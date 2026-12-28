@@ -4,11 +4,13 @@ An interactive and visual **eCommerce Sales Analysis Dashboard** built to track 
 
 ---
 
-## Dashboard Preview
+## Dashboard Preview Demo
 
 ![eCom Dashboard Demo](eCom%20Dashboard%20GIF.gif)
 
-<br>
+---
+
+## Dashboard Preview Image
 
 ![eCommerce Sales Dashboard](Ecommerce%20Dashboard.png)
 
@@ -48,6 +50,7 @@ An interactive and visual **eCommerce Sales Analysis Dashboard** built to track 
 | Dashboard Screenshot (PNG) | `Ecommerce Dashboard.png` |
 | Excel Project File | `Ecommerce_Sales.xlsx` |
 | Documentation | `README.md` |
+| Dashboard Preview GIF | `eCom_Dashboard_GIF.gif` |
 | Dashboard Preview Video | `eCom_Dashboard_Video.mp4` |
 
 ---
