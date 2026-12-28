@@ -6,6 +6,10 @@ An interactive and visual **eCommerce Sales Analysis Dashboard** built to track 
 
 ## Dashboard Preview
 
+![eCom Dashboard Demo](eCom%20Dashboard%20GIF.gif)
+
+<br>
+
 ![eCommerce Sales Dashboard](Ecommerce%20Dashboard.png)
 
 ---
