@@ -44,7 +44,7 @@ An interactive and visual **eCommerce Sales Analysis Dashboard** built to track 
 | Dashboard Screenshot (PNG) | `Ecommerce Dashboard.png` |
 | Excel Project File | `Ecommerce_Sales.xlsx` |
 | Documentation | `README.md` |
-| Dashboard Video | `eCom_Dashboard_Video.mp4` |
+| Dashboard Preview Video | `eCom_Dashboard_Video.mp4` |
 
 ---
 
